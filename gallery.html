@@ -1,0 +1,107 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise | Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="navbar">
+      <div class="brand">
+        <span>&#10084;&#65039;</span>
+        <span>Our Birthday Museum</span>
+      </div>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="music.html">Music</a>
+        <a href="messages.html">Messages</a>
+        <button type="button" class="message-btn" data-open-modal="videoModal" data-video-url="https://www.youtube.com/embed/dQw4w9WgXcQ">Watch The Guide</button>
+        <a href="login.html">Logout</a>
+      </div>
+    </nav>
+
+    <main class="content-card">
+      <section>
+        <h2>Our Memory Museum</h2>
+        <p class="lead">Every picture holds a story. Click on any memory to open it, and leave a sweet note about what you remember most.</p>
+        <div class="gallery-grid" data-gallery>
+          <article class="gallery-card" data-memory-id="first-date">
+            <figure>
+              <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgNDAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2cxJyB4MT0nMCcgeTE9JzAnIHgyPScxJyB5Mj0nMSc+PHN0b3Agb2Zmc2V0PScwJScgc3RvcC1jb2xvcj0nI2ZmYzlkZCcvPjxzdG9wIG9mZnNldD0nMTAwJScgc3RvcC1jb2xvcj0nI2ZmZTJlYycvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSc2MDAnIGhlaWdodD0nNDAwJyBmaWxsPSd1cmwoI2cxKScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkeT0nLjNlbScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzVhNGI4MScgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsc2Fucy1zZXJpZiIgZm9udC1zaXplPSczNic+TWVtb3J5IDAxPC90ZXh0Pjwvc3ZnPg==" alt="First date night placeholder" data-open-modal="imageModal" data-fullsize="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgNDAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2cxJyB4MT0nMCcgeTE9JzAnIHgyPScxJyB5Mj0nMSc+PHN0b3Agb2Zmc2V0PScwJScgc3RvcC1jb2xvcj0nI2ZmYzlkZCcvPjxzdG9wIG9mZnNldD0nMTAwJScgc3RvcC1jb2xvcj0nI2ZmZTJlYycvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSc2MDAnIGhlaWdodD0nNDAwJyBmaWxsPSd1cmwoI2cxKScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkeT0nLjNlbScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzVhNGI4MScgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsc2Fucy1zZXJpZiIgZm9udC1zaXplPSczNic+TWVtb3J5IDAxPC90ZXh0Pjwvc3ZnPg==" data-image-alt="First date night" data-caption="Our very first official date night. You were glowing." loading="lazy">
+            </figure>
+            <h3>First Date Night</h3>
+            <p>That evening when we got lost wandering the city but never stopped smiling.</p>
+            <div class="comment-log"></div>
+          </article>
+
+          <article class="gallery-card" data-memory-id="birthday-trip">
+            <figure>
+              <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgNDAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2cyJyB4MT0nMScgeTE9JzAnIHgyPScwJyB5Mj0nMSc+PHN0b3Agb2Zmc2V0PScwJScgc3RvcC1jb2xvcj0nI2ZmZTJlYycvPjxzdG9wIG9mZnNldD0nMTAwJScgc3RvcC1jb2xvcj0nI2Q2ZjVmMicvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSc2MDAnIGhlaWdodD0nNDAwJyBmaWxsPSd1cmwoI2cyKScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkeT0nLjNlbScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzVhNGI4MScgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsc2Fucy1zZXJpZiIgZm9udC1zaXplPSczNic+TWVtb3J5IDAyPC90ZXh0Pjwvc3ZnPg==" alt="Birthday trip placeholder" data-open-modal="imageModal" data-fullsize="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgNDAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2cyJyB4MT0nMScgeTE9JzAnIHgyPScwJyB5Mj0nMSc+PHN0b3Agb2Zmc2V0PScwJScgc3RvcC1jb2xvcj0nI2ZmZTJlYycvPjxzdG9wIG9mZnNldD0nMTAwJScgc3RvcC1jb2xvcj0nI2Q2ZjVmMicvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSc2MDAnIGhlaWdodD0nNDAwJyBmaWxsPSd1cmwoI2cyKScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkeT0nLjNlbScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzVhNGI4MScgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsc2Fucy1zZXJpZiIgZm9udC1zaXplPSczNic+TWVtb3J5IDAyPC90ZXh0Pjwvc3ZnPg==" data-image-alt="Birthday getaway" data-caption="The birthday getaway where everything felt light and perfect." loading="lazy">
+            </figure>
+            <h3>Birthday Getaway</h3>
+            <p>The weekend escape that made us fall even more in love with road trips together.</p>
+            <div class="comment-log"></div>
+          </article>
+
+          <article class="gallery-card" data-memory-id="sunrise">
+            <figure>
+              <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgNDAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2czJyB4MT0nMCcgeTE9JzEnIHgyPScxJyB5Mj0nMCc+PHN0b3Agb2Zmc2V0PScwJScgc3RvcC1jb2xvcj0nI2ZmYzlkZCcvPjxzdG9wIG9mZnNldD0nMTAwJScgc3RvcC1jb2xvcj0nI2U1ZTBmZicvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSc2MDAnIGhlaWdodD0nNDAwJyBmaWxsPSd1cmwoI2czKScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkeT0nLjNlbScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzVhNGI4MScgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsc2Fucy1zZXJpZiIgZm9udC1zaXplPSczNic+TWVtb3J5IDAzPC90ZXh0Pjwvc3ZnPg==" alt="Sunrise placeholder" data-open-modal="imageModal" data-fullsize="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgNDAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2czJyB4MT0nMCcgeTE9JzEnIHgyPScxJyB5Mj0nMCc+PHN0b3Agb2Zmc2V0PScwJScgc3RvcC1jb2xvcj0nI2ZmYzlkZCcvPjxzdG9wIG9mZnNldD0nMTAwJScgc3RvcC1jb2xvcj0nI2U1ZTBmZicvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSc2MDAnIGhlaWdodD0nNDAwJyBmaWxsPSd1cmwoI2czKScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkeT0nLjNlbScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzVhNGI4MScgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsc2Fucy1zZXJpZiIgZm9udC1zaXplPSczNic+TWVtb3J5IDAzPC90ZXh0Pjwvc3ZnPg==" data-image-alt="Sunrise moment" data-caption="The sunrise we watched wrapped in blankets, dreaming about the future." loading="lazy">
+            </figure>
+            <h3>Sunrise Promise</h3>
+            <p>The morning we decided to chase our dreams together, one sunrise at a time.</p>
+            <div class="comment-log"></div>
+          </article>
+
+          <article class="gallery-card" data-memory-id="silly-selfies">
+            <figure>
+              <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgNDAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2c0JyB4MT0nMCcgeTE9JzAnIHgyPScxJyB5Mj0nMCc+PHN0b3Agb2Zmc2V0PScwJScgc3RvcC1jb2xvcj0nI2ZmZTJlYycvPjxzdG9wIG9mZnNldD0nMTAwJScgc3RvcC1jb2xvcj0nI2ZmYzlkZCcvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSc2MDAnIGhlaWdodD0nNDAwJyBmaWxsPSd1cmwoI2c0KScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkeT0nLjNlbScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzVhNGI4MScgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsc2Fucy1zZXJpZiIgZm9udC1zaXplPSczNic+TWVtb3J5IDA0PC90ZXh0Pjwvc3ZnPg==" alt="Silly selfies placeholder" data-open-modal="imageModal" data-fullsize="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgNDAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2c0JyB4MT0nMCcgeTE9JzAnIHgyPScxJyB5Mj0nMCc+PHN0b3Agb2Zmc2V0PScwJScgc3RvcC1jb2xvcj0nI2ZmZTJlYycvPjxzdG9wIG9mZnNldD0nMTAwJScgc3RvcC1jb2xvcj0nI2ZmYzlkZCcvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSc2MDAnIGhlaWdodD0nNDAwJyBmaWxsPSd1cmwoI2c0KScvPjx0ZXh0IHg9JzUwJScgeT0nNTAlJyBkeT0nLjNlbScgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nIzVhNGI4MScgZm9udC1mYW1pbHk9IidTZWdvZSBVSScsc2Fucy1zZXJpZiIgZm9udC1zaXplPSczNic+TWVtb3J5IDA0PC90ZXh0Pjwvc3ZnPg==" data-image-alt="Silly selfies" data-caption="Our silliest selfies that still make me laugh every time." loading="lazy">
+            </figure>
+            <h3>Silly Selfies</h3>
+            <p>The goofy photo booth reel that proves we are the best kind of weird together.</p>
+            <div class="comment-log"></div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Video walkthrough modal shared across internal pages -->
+  <div class="modal-backdrop" data-modal="videoModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Let me walk you through</h3>
+        <button type="button" class="close-modal" data-close-modal>&times;</button>
+      </div>
+      <div class="modal-body">
+        <iframe data-reset-on-close="true" src="" data-src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Birthday walkthrough" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <p>This video explains why I picked each room and how to explore them. Replace the link with our own video when you are ready.</p>
+    </div>
+  </div>
+
+  <!-- Fullscreen image modal for memories -->
+  <div class="modal-backdrop" data-modal="imageModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Memory spotlight</h3>
+        <button type="button" class="close-modal" data-close-modal>&times;</button>
+      </div>
+      <div class="modal-body">
+        <img data-modal-image src="" alt="Memory photo" style="width: 100%; display: block; border-radius: 18px;">
+      </div>
+      <p data-modal-caption></p>
+      <div class="comment-log" id="imageModalComments"></div>
+      <form class="modal-comment-form" id="imageModalForm">
+        <label for="imageModalNote">Add a loving caption</label>
+        <textarea id="imageModalNote" placeholder="Write your memory here..."></textarea>
+        <button type="submit">Save Memory</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

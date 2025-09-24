@@ -1,0 +1,34 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise | Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="login-wrap">
+    <div class="login-card">
+      <header>
+        <h1>Welcome, My Love</h1>
+        <p>Log in to open the birthday surprise I prepared for you.</p>
+      </header>
+
+      <!-- Simple login gate for the experience -->
+      <form id="loginForm">
+        <div class="form-control">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-control">
+          <label for="password">Secret Word</label>
+          <input type="password" id="password" name="password" placeholder="Guess the magic word" required>
+        </div>
+        <p class="form-feedback" id="loginFeedback"></p>
+        <button type="submit" class="primary-btn">Open The Surprise</button>
+      </form>
+    </div>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>

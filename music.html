@@ -1,0 +1,132 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise | Music</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <nav class="navbar">
+        <div class="brand">
+          <span>&#10084;&#65039;</span>
+          <span>Our Birthday Museum</span>
+        </div>
+        <div class="nav-links">
+          <a href="home.html">Home</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="music.html" class="active">Music</a>
+          <a href="messages.html">Messages</a>
+          <button type="button" class="message-btn" data-open-modal="videoModal"
+            data-video-url="https://www.youtube.com/embed/dQw4w9WgXcQ">Watch The
+            Guide</button>
+          <a href="login.html">Logout</a>
+        </div>
+      </nav>
+
+      <main class="content-card">
+        <section>
+          <h2>Our Soundtrack</h2>
+          <p class="lead">These songs are the soundtrack to our story. Press
+            play, read the little notes, and remember the moments they belong
+            to.</p>
+
+          <!-- Shared audio element + controls -->
+          <div class="player-controls">
+            <button type="button" data-player-action="prev"
+              aria-label="Previous song">&#9664;</button>
+            <button type="button" class="primary-control"
+              data-player-action="toggle">Play</button>
+            <button type="button" data-player-action="next"
+              aria-label="Next song">&#9654;</button>
+          </div>
+          <div class="volume-control">
+            <label for="volumeSlider">Volume</label>
+            <input id="volumeSlider" type="range" min="0" max="1" step="0.05"
+              value="0.8" data-player-volume>
+          </div>
+          <audio id="audioPlayer" preload="metadata"></audio>
+
+          <div class="music-grid">
+            <article class="track-card" data-track-index="0"
+              data-audio-src="audio\SSvid.net--Gustavo-Cerati-Adiós-Video-Oficial.mp3">
+              <div class="track-meta">
+                <h4 data-track-title>Adiós - Gustavo Cerati</h4>
+                <p data-track-message>Es increíble como la primera canción con la que empecé esta playlist, literalmente se llama ADIÓS</p>
+              </div>
+            </article>
+
+            <article class="track-card" data-track-index="1"
+              data-audio-src="audio/roadtrip-anthem.mp3">
+              <div class="track-meta">
+                <h4 data-track-title>Roadtrip Anthem</h4>
+                <p data-track-message>The track we screamed at the top of our
+                  lungs with the windows down and the horizon ahead.</p>
+              </div>
+            </article>
+
+            <article class="track-card" data-track-index="2"
+              data-audio-src="audio/lazy-sunday.mp3">
+              <div class="track-meta">
+                <h4 data-track-title>Lazy Sunday</h4>
+                <p data-track-message>The soft song that always plays during our
+                  cozy mornings, coffee in hand and hearts full.</p>
+              </div>
+            </article>
+          </div>
+          <div class="music-grid">
+            <article class="track-card" data-track-index="0"
+              data-audio-src="audio/our-song-1.mp3">
+              <div class="track-meta">
+                <h4 data-track-title>Our First Dance</h4>
+                <p data-track-message>This is the song that played while we
+                  danced in the kitchen and forgot about the world outside.</p>
+              </div>
+            </article>
+
+            <article class="track-card" data-track-index="1"
+              data-audio-src="audio/roadtrip-anthem.mp3">
+              <div class="track-meta">
+                <h4 data-track-title>Roadtrip Anthem</h4>
+                <p data-track-message>The track we screamed at the top of our
+                  lungs with the windows down and the horizon ahead.</p>
+              </div>
+            </article>
+
+            <article class="track-card" data-track-index="2"
+              data-audio-src="audio/lazy-sunday.mp3">
+              <div class="track-meta">
+                <h4 data-track-title>Lazy Sunday</h4>
+                <p data-track-message>The soft song that always plays during our
+                  cozy mornings, coffee in hand and hearts full.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Video walkthrough modal shared across internal pages -->
+    <div class="modal-backdrop" data-modal="videoModal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3>Let me walk you through</h3>
+          <button type="button" class="close-modal"
+            data-close-modal>&times;</button>
+        </div>
+        <div class="modal-body">
+          <iframe data-reset-on-close="true" src
+            data-src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            title="Birthday walkthrough"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
+        </div>
+        <p>This video explains why I picked each room and how to explore them.
+          Replace the link with our own video when you are ready.</p>
+      </div>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

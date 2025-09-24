@@ -1,0 +1,55 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="navbar">
+      <div class="brand">
+        <span>&#10084;&#65039;</span>
+        <span>Our Birthday Museum</span>
+      </div>
+      <div class="nav-links">
+        <a href="home.html" class="active">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="music.html">Music</a>
+        <a href="messages.html">Messages</a>
+        <button type="button" class="message-btn" data-open-modal="videoModal" data-video-url="https://www.youtube.com/embed/dQw4w9WgXcQ">Watch The Guide</button>
+        <a href="login.html">Logout</a>
+      </div>
+    </nav>
+
+    <main class="content-card">
+      <section class="hero">
+        <div class="hero-copy">
+          <h2>Happy Birthday, Beautiful!</h2>
+          <p>Welcome to a little digital museum made with love. Each room holds memories, songs, and surprises that remind me why you are the best part of every day.</p>
+          <p class="lead">Start wherever you like: relive our moments in the gallery, listen to our soundtrack, or open the secret letters in the messages room.</p>
+          <div class="badge">Today is all about you.</div>
+        </div>
+        <div class="hero-visual" aria-hidden="true"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Video walkthrough modal -->
+  <div class="modal-backdrop" data-modal="videoModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Let me walk you through</h3>
+        <button type="button" class="close-modal" data-close-modal>&times;</button>
+      </div>
+      <div class="modal-body">
+        <iframe data-reset-on-close="true" src="" data-src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Birthday walkthrough" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <p>This video explains why I picked each room and how to explore them. Replace the link with our own video when you are ready.</p>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

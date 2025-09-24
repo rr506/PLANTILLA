@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Surprise | Messages</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <nav class="navbar">
+      <div class="brand">
+        <span>&#10084;&#65039;</span>
+        <span>Our Birthday Museum</span>
+      </div>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="music.html">Music</a>
+        <a href="messages.html" class="active">Messages</a>
+        <button type="button" class="message-btn" data-open-modal="videoModal" data-video-url="https://www.youtube.com/embed/dQw4w9WgXcQ">Watch The Guide</button>
+        <a href="login.html">Logout</a>
+      </div>
+    </nav>
+
+    <main class="content-card">
+      <section>
+        <h2>Letters For You</h2>
+        <p class="lead">Each button unlocks a letter or surprise crafted just for you. Download them, keep them, and read them whenever you need a smile.</p>
+        <div class="messages-grid">
+          <article class="download-card">
+            <div>
+              <h3>Birthday Letter</h3>
+              <p>The heartfelt letter that talks about everything I adore about you, from your smile to your golden heart.</p>
+            </div>
+            <a href="documents/birthday-letter.pdf" download>Download</a>
+          </article>
+
+          <article class="download-card">
+            <div>
+              <h3>Future Bucket List</h3>
+              <p>All the adventures I want us to take hand in hand. Let us check them off together.</p>
+            </div>
+            <a href="documents/future-bucket-list.pdf" download>Download</a>
+          </article>
+
+          <article class="download-card">
+            <div>
+              <h3>Photo Book</h3>
+              <p>A printable mini photo book ready for you to open or share. Replace this link with the final file.</p>
+            </div>
+            <a href="documents/photo-book.pdf" download>Download</a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Video walkthrough modal shared across internal pages -->
+  <div class="modal-backdrop" data-modal="videoModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Let me walk you through</h3>
+        <button type="button" class="close-modal" data-close-modal>&times;</button>
+      </div>
+      <div class="modal-body">
+        <iframe data-reset-on-close="true" src="" data-src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Birthday walkthrough" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <p>This video explains why I picked each room and how to explore them. Replace the link with our own video when you are ready.</p>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
